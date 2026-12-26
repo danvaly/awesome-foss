@@ -18,6 +18,10 @@ My personal list of tested and awesome opensource tools to use for your project.
 - [CloudPanel](https://www.cloudpanel.io/) - CloudPanel is a free software to configure and manage a server with an obsessive focus on simplicity.
 Run Static Websites, PHP, Node.js, Reverse Proxies, and Python Applications.
 
+## Mobile & Productivity
+
+- [Annapurna](https://github.com/ShashankS1011/Annapurna) - Offline-first, zero-tracker native Android family cookbook, 7-day meal planner, and hands-free kitchen assistant.
+
 ## Workflow Engine
 
 - [WIndmill](https://www.windmill.dev/) - Turn scripts into auto-generated UIs, APIs and cron jobs. Compose them as workflows or data pipelines.Build complex, data-intensive apps with ease.
